@@ -1,4 +1,4 @@
-# Hi, I'm 4rata 👋
+# Hi, I'm Arata 👋
 
 Discord bot と音楽まわりのツールを作っています
 
