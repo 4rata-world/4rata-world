@@ -22,4 +22,4 @@ Discord bot と音楽まわりのツールを作っています
 ![SolidWorks](https://img.shields.io/badge/-SolidWorks-E2231A?logo=dassaultsystemes&logoColor=white)
 
 ## 📫 Contact
-- Discord: （ここにID）
+- Discord:@asta_risk
